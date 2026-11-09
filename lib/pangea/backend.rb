@@ -6,7 +6,7 @@ require 'open3'
 module Pangea
   # Backend selection + auto-discovery layer.
   #
-  # Per theory/MAGMA.md §II.11, Pangea supports two execution backends —
+  # Pangea supports two execution backends —
   # tofu (historical default) and magma (pleme-io's Rust-native
   # executor). The selected backend consumes Pangea-rendered Terraform
   # JSON and drives plan/apply/destroy.

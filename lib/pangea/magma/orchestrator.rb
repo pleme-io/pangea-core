@@ -7,8 +7,7 @@ require_relative 'distribution'
 module Pangea
   module Magma
     # The umbrella primitive — composes Workspace + Chain + Migration
-    # + Distribution into one operator-facing surface. Per
-    # theory/PANGEA-MAGMA-ORCHESTRATION.md §III.6.
+    # + Distribution into one operator-facing surface.
     #
     # Authors:
     #

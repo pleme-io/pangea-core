@@ -6,7 +6,7 @@ require_relative 'chain'
 module Pangea
   module Magma
     # Strategy for distributing architecture pieces across workspaces.
-    # Per theory/PANGEA-MAGMA-ORCHESTRATION.md §III.4. The
+    # The
     # distribution doesn't change WHAT is deployed — only WHERE it
     # lives in state organization.
     #

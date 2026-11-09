@@ -5,8 +5,7 @@ require 'json'
 module Pangea
   module Magma
     # Typed orchestration hints — how the chain should be executed,
-    # not what it executes. Per
-    # theory/PANGEA-MAGMA-ORCHESTRATION.md §III.5 (M0.4).
+    # not what it executes (M0.4).
     #
     # Authors:
     #

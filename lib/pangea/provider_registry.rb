@@ -18,7 +18,7 @@ module Pangea
   #   * Law A2 — a workspace with resources MUST carry a non-empty
   #              `terraform.required_providers`.
   #   * Law A3 — every resource-type prefix MUST be a key in it.
-  # (see magma-test-laws/src/architecture.rs; theory/EXECUTOR-MIGRATION.md)
+  # (see magma-test-laws/src/architecture.rs)
   #
   # So a "magma-clean" config must declare every provider it uses. Rather
   # than ask each architecture/workspace to hand-write the block (fragile,

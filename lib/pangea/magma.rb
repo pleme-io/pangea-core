@@ -8,8 +8,8 @@ require_relative 'magma/runner'
 module Pangea
   # Ruby wrapper around the `magma` CLI's fixture / capabilities surface.
   #
-  # Per theory/MAGMA.md §II.8 interface 1 (drop-in CLI), §II.11 (backend
-  # auto-discovery), and §II.6 (test corpus). This module exists so
+  # It covers the drop-in CLI interface, backend auto-discovery, and the
+  # test corpus. This module exists so
   # pangea-* gems' rspec suites can verify "this workspace works under
   # magma" with one matcher invocation — no shelling out manually, no
   # JSON parsing per consumer.
@@ -53,7 +53,7 @@ module Pangea
       end
 
       # Probe magma's capability manifest. Returns the parsed JSON
-      # Hash (matching the schema in theory/MAGMA.md §II.11) or
+      # Hash (magma's capability-manifest schema) or
       # raises Pangea::Backend::BackendUnavailable if magma isn't on PATH.
       def capabilities
         @capabilities ||= probe_capabilities
@@ -81,7 +81,7 @@ module Pangea
 
       # Drive `magma flow run <flow.json>` and parse the AggregateReport.
       # `flow` is the typed flow shape (workspaces + edges); see
-      # `magma-flow` / theory/PANGEA-MAGMA-ORCHESTRATION.md §IV.
+      # `magma-flow`.
       def flow(flow_hash)
         Runner.invoke('flow', json_arg: flow_hash)
       rescue Runner::SubprocessError => e

@@ -5,8 +5,7 @@ require 'json'
 module Pangea
   class CLI
     # `pangea orchestrate <distribution.rb>` — the cross-workspace
-    # operator surface (M0.5). Per
-    # theory/PANGEA-MAGMA-ORCHESTRATION.md §III.6.
+    # operator surface (M0.5).
     #
     # The given Ruby file must define exactly one of:
     #

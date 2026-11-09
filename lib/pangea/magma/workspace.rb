@@ -6,7 +6,6 @@ module Pangea
   module Magma
     # Typed Pangea workspace declaration — the M0.1 primitive that
     # mirrors `magma_pangea::workspace::Workspace` (the Rust trait).
-    # Per theory/PANGEA-MAGMA-ORCHESTRATION.md §III.1.
     #
     # Authors:
     #

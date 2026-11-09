@@ -35,8 +35,6 @@ module Pangea
     #   STACK.chain         # → Pangea::Magma::Chain
     #   STACK.orchestrator  # → Pangea::Magma::Orchestrator
     #   STACK.deploy!       # convenience for STACK.orchestrator.deploy!
-    #
-    # Per theory/PANGEA-MAGMA-ORCHESTRATION.md §III.6.
     class Stack
       attr_reader :name, :chain, :orchestrator, :distribution, :optimization, :attestation
 

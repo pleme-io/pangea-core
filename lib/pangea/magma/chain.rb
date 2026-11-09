@@ -7,8 +7,7 @@ require_relative 'runner'
 module Pangea
   module Magma
     # Typed DAG of Workspaces wired by ChainEdges. Mirrors
-    # `magma_pangea::chain::WorkspaceChain` (per theory/MAGMA.md §II.9
-    # and theory/PANGEA-MAGMA-ORCHESTRATION.md §III.2).
+    # `magma_pangea::chain::WorkspaceChain`.
     #
     # Authors:
     #

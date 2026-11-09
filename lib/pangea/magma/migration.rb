@@ -6,7 +6,7 @@ require_relative 'runner'
 module Pangea
   module Magma
     # Typed state-organization migration — the load-bearing surgical
-    # operation per theory/PANGEA-MAGMA-ORCHESTRATION.md §III.3 + §V.
+    # operation.
     #
     # Migrations move resources from one workspace's state to another
     # without recreate, preserving identity (ARNs, UUIDs, etc.).
@@ -70,8 +70,7 @@ module Pangea
 
         # Apply the typed Plan via `magma migrate <plan.json>`. Returns
         # the parsed `MigrationReceipt` Hash on success (with BLAKE3
-        # state-file hashes pre/post per
-        # theory/PANGEA-MAGMA-ORCHESTRATION.md §V). Raises on either
+        # state-file hashes pre/post). Raises on either
         # invariant violation or magma exit≠0.
         def apply!
           raise InvariantViolation,
@@ -80,8 +79,7 @@ module Pangea
           unless @migration.from_state_path
             raise ArgumentError,
                   "Migration#apply! requires from_state_path — declare with " \
-                  "`from_state_path: 'workspaces/<src>/terraform.tfstate'` " \
-                  "(see theory/PANGEA-MAGMA-ORCHESTRATION.md §V)"
+                  "`from_state_path: 'workspaces/<src>/terraform.tfstate'`"
           end
           unless @migration.to_state_path
             raise ArgumentError,
